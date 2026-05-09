@@ -11,7 +11,8 @@
       "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\2000f\\\\Desktop\\\\Claude Code\\\\Bildgröße-Anpasser\" -Recurse -File)",
       "Bash(Select-Object FullName, Extension)",
       "Bash(git *)",
-      "PowerShell(git *)"
+      "PowerShell(git *)",
+      "PowerShell(Get-ChildItem *)"
     ]
   },
   "hooks": {
@@ -21,8 +22,8 @@
         "hooks": [
           {
             "type": "command",
-            "shell": "powershell",
             "command": "cd 'C:\\Users\\2000f\\Desktop\\Claude Code\\Bildgröße-Anpasser'; $status = git status --porcelain; if ($status) { git add index.html; git commit -m \"auto: $(Get-Date -Format 'yyyy-MM-dd HH:mm')\"; git push origin master }",
+            "shell": "powershell",
             "statusMessage": "Pushing to GitHub..."
           }
         ]

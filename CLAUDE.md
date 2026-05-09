@@ -2,6 +2,10 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## User
+
+The user's name is Felix.
+
 ## Project
 
 Single-file browser app (`index.html`) — no build step, no dependencies, no package manager. Open directly in Chrome or Edge (Firefox/Safari lack the File System Access API).
