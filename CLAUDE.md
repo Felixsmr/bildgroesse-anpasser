@@ -44,3 +44,6 @@ Remote: `https://github.com/Felixsmr/bildgroesse-anpasser` (branch `master`)
 A PostToolUse hook in `.claude/settings.local.json` auto-commits and pushes `index.html` to `origin/master` after every Edit or Write. Commit messages are timestamped (`auto: yyyy-MM-dd HH:mm`).
 
 **Rule:** After every change to any file in this repository, stage and push it to `origin/master` immediately. Do not batch changes — push after each file edit.
+
+## Image Processing if working on the image-resizer app again\n\n## Image Processing
+- For image resize/quality work: use multi-step downscaling (not single-step) and enforce reasonable minimum dimensions to prevent pixelation

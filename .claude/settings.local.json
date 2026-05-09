@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(& \"C:/Users/2000f/.local/bin/python3.14.exe\" \"c:/Users/2000f/Desktop/Claude Code/Python testing/test.py\")",
+      "PowerShell(Start-Process \"C:\\\\Users\\\\2000f\\\\Desktop\\\\Claude Code\\\\Python testing\\\\tictactoe.html\")",
+      "PowerShell(Rename-Item *)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\2000f\\\\Desktop\\\\Claude Code\\\\Bildgröße-Anpasser\" -Recurse -Force)",
+      "Bash(Select-Object -Property FullName, PSIsContainer)",
+      "Bash(Sort-Object FullName)",
+      "PowerShell(Start-Process \"C:\\\\Users\\\\2000f\\\\Desktop\\\\Claude Code\\\\Bildgröße-Anpasser\\\\index.html\")",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\2000f\\\\Desktop\\\\Claude Code\\\\Bildgröße-Anpasser\" -Recurse -File)",
+      "Bash(Select-Object FullName, Extension)",
+      "Bash(git *)",
+      "PowerShell(git *)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "powershell",
+            "command": "cd 'C:\\Users\\2000f\\Desktop\\Claude Code\\Bildgröße-Anpasser'; $status = git status --porcelain; if ($status) { git add index.html; git commit -m \"auto: $(Get-Date -Format 'yyyy-MM-dd HH:mm')\"; git push origin master }",
+            "statusMessage": "Pushing to GitHub..."
+          }
+        ]
+      }
+    ]
+  }
+}
