@@ -42,3 +42,5 @@ Everything lives in `index.html`: HTML markup, CSS (dark theme, `#0f1117` backgr
 Remote: `https://github.com/Felixsmr/bildgroesse-anpasser` (branch `master`)
 
 A PostToolUse hook in `.claude/settings.local.json` auto-commits and pushes `index.html` to `origin/master` after every Edit or Write. Commit messages are timestamped (`auto: yyyy-MM-dd HH:mm`).
+
+**Rule:** After every change to any file in this repository, stage and push it to `origin/master` immediately. Do not batch changes — push after each file edit.
